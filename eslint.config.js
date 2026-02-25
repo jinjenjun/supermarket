@@ -35,6 +35,12 @@ export default defineConfigWithVueTs(
                     },
                 },
             ],
+
+            'vue/block-lang': ['error', {
+                script: 'js',
+                style: 'css',
+                template: 'html'
+            }],
         },
     },
     prettier,
